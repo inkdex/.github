@@ -12,21 +12,32 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check branch pattern
+        id: check
+        env:
+          DELETED_REF: ${{ github.event.ref }}
         run: |
-          if [[ ! "${{ github.ref_name }}" =~ ^[0-9]+\.[0-9]+/.+ ]]; then
-            echo "Skip" && exit 0
+          if [[ "$DELETED_REF" =~ ^[0-9]+\.[0-9]+/.+ ]]; then
+            echo "match=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Skip"
           fi
       - name: Checkout Branch
+        if: steps.check.outputs.match == 'true'
         uses: actions/checkout@v6
         with:
           ref: "gh-pages"
       - name: Git Configuration
+        if: steps.check.outputs.match == 'true'
         run: |
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git config --global user.name "github-actions[bot]"
       - name: Delete Branch Extensions
-        run: rm -rf "./${{ github.event.ref }}"
+        if: steps.check.outputs.match == 'true'
+        env:
+          DELETED_REF: ${{ github.event.ref }}
+        run: rm -rf "./$DELETED_REF"
       - name: Commit and Push
+        if: steps.check.outputs.match == 'true'
         run: |
           git add --all
           if git diff --cached --quiet; then
