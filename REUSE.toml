@@ -1,0 +1,16 @@
+version = 1
+
+[[annotations]]
+path = "assets/*"
+SPDX-FileCopyrightText = "2026 The Inkdex maintainers"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "AI_TOOL_POLICY.md"
+SPDX-FileCopyrightText = [
+  "The Fedora Project contributors",
+  "The LLVM Project contributors",
+  "The Bytecode Alliance",
+  "2026 The Inkdex maintainers",
+]
+SPDX-License-Identifier = "Apache-2.0 WITH LLVM-exception AND CC-BY-4.0"

@@ -1,3 +1,9 @@
+<!--
+SPDX-FileCopyrightText: 2026 The Inkdex maintainers
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+-->
+
 <div align="center">
 	<img src="../assets/iPhone.avif" alt="Paperback App" height="300px">
 	<h1>Inkdex</h1>
