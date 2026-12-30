@@ -4,7 +4,9 @@
 
 Contributors may use whatever tools they would like to craft their contributions, but there must be a human in the loop. Contributors must read and review all LLM-generated code or documentation before they ask other project members to review it. The contributor is always the author and is fully accountable for their contributions. Contributors should be sufficiently confident that the contribution is high enough quality that asking for a review is a good use of scarce maintainer time, and they should be able to answer questions about their work during review.
 
-All communication, on GitHub and any other Inkdex platform, **MUST** be written by humans. This includes pull request descriptions, commit messages, issues, comments, and reviews. Reviewing AI-generated text before posting it is not enough. Tools may be used to translate text you wrote yourself, as long as you include the original.
+All communication, on GitHub and any other Inkdex platform, **MUST** be written by humans. This includes pull request titles and descriptions, issues, comments, and reviews. Reviewing AI-generated text before posting it is not enough. Tools may be used to translate text you wrote yourself, as long as you include the original.
+
+Commit messages are the only exception: tools may draft them, but contributors must review every message, and edit it where needed, before opening a pull request. They should be short, technical, and accurate, and follow the [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0) specification.
 
 We expect that new contributors will be less confident in their contributions, and our guidance to them is to start with small contributions that they can fully understand to build confidence. We aspire to be a welcoming community that helps new contributors grow their expertise, but learning involves taking small steps, getting feedback, and iterating. Passing maintainer feedback to an LLM doesn’t help anyone grow, and does not sustain our community.
 
@@ -12,9 +14,11 @@ As a consequence of our position that the contributor proposing changes is fully
 
 This policy includes, but is not limited to, the following kinds of contributions:
  - Code, usually in the form of a pull request
- - RFCs or design proposals
+ - Design proposals
  - Issues or security vulnerabilities
  - Comments and feedback on pull requests
+
+This policy only applies to work intended for Inkdex. What you do in your own fork or copy is entirely up to you. If you decide to contribute that work, make sure that all of it, including the existing commits, complies with this policy.
 
 ## Details
 
@@ -26,7 +30,7 @@ AI tools must not be used to fix GitHub issues labelled good first issue. These 
 
 ## Extractive Contributions
 
-The reason for our “human-in-the-loop” contribution policy is that processing patches, PRs, RFCs, and comments to Inkdex projects is not free – it takes a lot of maintainer time and energy to review those contributions! Sending the unreviewed output of an LLM to open source project maintainers extracts work from them in the form of design and code review, so we call this kind of contribution an “extractive contribution”.
+The reason for our “human-in-the-loop” contribution policy is that processing patches, PRs, and comments to Inkdex projects is not free – it takes a lot of maintainer time and energy to review those contributions! Sending the unreviewed output of an LLM to open source project maintainers extracts work from them in the form of design and code review, so we call this kind of contribution an “extractive contribution”.
 
 Our **golden rule** is that a contribution should be worth more to the project than the time it takes to review it. These ideas are captured by this quote from the book [Working in Public](https://press.stripe.com/working-in-public) by Nadia Eghbal:
 
